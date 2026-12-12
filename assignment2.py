@@ -1,6 +1,6 @@
 ##print value,type & memory address
 
-import sys
+from sys import getsizeof
 
 
 Application_type = "Personal Loan"
